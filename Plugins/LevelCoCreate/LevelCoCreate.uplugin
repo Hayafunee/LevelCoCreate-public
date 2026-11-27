@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "LevelCoCreate",
+  "Description": "Preview live text changes while playtesting in Unreal Editor.",
+  "Category": "Level Design",
+  "CreatedBy": "LevelCoCreate contributors",
+  "DocsURL": "https://github.com/Hayafunee/LevelCoCreate-public",
+  "CanContainContent": false,
+  "Modules": [
+    { "Name": "LevelCoCreate", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "LevelCoCreateEditor", "Type": "Editor", "LoadingPhase": "PostEngineInit" }
+  ]
+}
